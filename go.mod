@@ -2,7 +2,7 @@ module github.com/hamanakam1/vortexmesh
 
 go 1.26.0
 
-require github.com/quic-go/quic-go v0.65.0
+require github.com/quic-go/quic-go v0.66.0
 
 require modernc.org/sqlite v1.62.0
 
